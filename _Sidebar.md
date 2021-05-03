@@ -1,0 +1,11 @@
+**1. Semantic types**
+* [SampleData[MAGs]](https://github.com/bokulich-lab/q2-types-genomics/wiki#sampledatamags)
+* [SampleData[MultiBowtie2Index]](https://github.com/bokulich-lab/q2-types-genomics/wiki#sampledatamultibowtie2index)
+* [SampleData[Contigs]](https://github.com/bokulich-lab/q2-types-genomics/wiki#sampledatacontigs)
+* [FeatureData[MAG]](https://github.com/bokulich-lab/q2-types-genomics/wiki#featuredatamag)
+* [FeatureData[NOG]](https://github.com/bokulich-lab/q2-types-genomics/wiki#featuredatanog)
+* [FeatureData[OG]](https://github.com/bokulich-lab/q2-types-genomics/wiki#featuredataog)
+* [FeatureData[KEGG]](https://github.com/bokulich-lab/q2-types-genomics/wiki#featuredatakegg)
+* [GenomeData[Loci]](https://github.com/bokulich-lab/q2-types-genomics/wiki#genomedataloci)
+* [GenomeData[Sequence]](https://github.com/bokulich-lab/q2-types-genomics/wiki#genomedatasequence)
+* [GenomeData[ProteinSequence]](https://github.com/bokulich-lab/q2-types-genomics/wiki#genomedataproteinsequence)
